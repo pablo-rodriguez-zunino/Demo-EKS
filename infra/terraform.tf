@@ -13,7 +13,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket  = "vmsilvamolina-tf-state"
+    bucket  = "demo-bucket-pablito-95"
     key     = "eks-demo/terraform.tfstate"
     region  = "us-east-1"
     encrypt = true
